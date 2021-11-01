@@ -12,4 +12,4 @@
 | Week 2 | :x: | Chris Choi | [PWM for LEDs on Master Device] |
 | Week 3 | :x: | Dazong Chen | [Get socket server running] |
 | Week 3 | :x: | Chris Choi | [Get socket client running] |
-| Week 3 | :x: | Dazong Chen and Chris Choi | [System Integration (Master + Slave] |
+| Week 3 | :x: | Chris Choi and Dazong Chen | [System Integration (Master + Slave] |
