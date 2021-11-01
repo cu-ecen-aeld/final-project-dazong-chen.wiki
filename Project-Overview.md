@@ -28,7 +28,7 @@ While not an open source project, an [I2C tutorial](https://www.teachmemicro.com
 We are going to utilize the lecture material from the AESD course, specifically the content on configuring and deploying Buildroot systems. 
 
 ### New Content
-
+The project implements asynchronous interrupts between the sensors and the BeagleBones.  This will be generated from the sensors when new data is ready.  The slave BeagleBone will receive this interrupt, process the incoming data, and send the data to the master BeagleBone.  The master BeagleBone will then receive the data from the slave BeagleBone through I2C and then display the corresponding results to the user through LEDs
 ### Shared Material
 N/A
 
