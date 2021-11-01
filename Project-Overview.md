@@ -21,7 +21,7 @@ HTU21DF Temp & Humidity sensor\
 LEDs
 
 ### Open Source Projects Used
-We plan on using the BeagleBone Black device tree open source project (located at git://github.com/derekmolloy/boneDeviceTree.git) 
+We plan on using the BeagleBone Black device tree open source project (located at git://github.com/derekmolloy/boneDeviceTree.git)\
 While not an open source project, an I2C tutorial will be utilized as reference (located at https://www.teachmemicro.com/beaglebone-black-mpu6050-i2c-tutorial-part-2/)
 
 ### Previously Discussed Content
