@@ -14,6 +14,10 @@ We will be using Buildroot to deploy onto our BeagleBone Black Rev C development
 ### Hardware Platform
 Our project will utilize the BeagleBone Black Rev C with an onboard micro HDMI port, 512MB of DDR3L DRAM, 4GB onboard flash memory, and an AM3358 processor at 1GHz.  A custom Linux Buildroot image will be loaded onto a micro SD card based off of the Assignment 5 repository from the AESD course.
 
+#### Hardware Schematic
+![BBB Master Hardware Schematic](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/BBB_Master_Schematic.png)
+![BBB Slave Hardware Schematic](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/BBB_Slave_Schematic.png)
+
 ### Hardware
 2x Beaglebone Black\
 SparkFun RGB and Gesture Sensor - APDS-9960\
