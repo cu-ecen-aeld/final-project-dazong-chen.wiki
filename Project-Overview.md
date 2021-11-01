@@ -26,9 +26,9 @@ We are going to utilize the lecture material from the AESD course, specifically 
 ### Shared Material
 N/A
 
-Source Code Organization
-The Buildroot repository will be located at: LINK HERE
-The application code will be located at: LINK HERE
+### Source Code Organization
+The Buildroot repository will be located at: [buildroot]()\
+The application code will be located at: [application]()\
 
 ### Group Overview
 Chris Choi - co-leading firmware development, leading\
