@@ -31,7 +31,6 @@ The Buildroot repository will be located at: LINK HERE
 The application code will be located at: LINK HERE
 
 ### Group Overview
-Team Project Members
 Chris Choi - co-leading firmware development, leading\
 Dazong Chen - co-leading firmware development, leading
 
@@ -45,8 +44,8 @@ Will be added upon completion of the project.
 To be determined....
 
 ### Hardware
-2x Beaglebone Black
-SparkFun RGB and Gesture Sensor - APDS-9960
-HTU21DF Temp & Humidity sensor
-LEDs
+2x Beaglebone Black\
+SparkFun RGB and Gesture Sensor - APDS-9960\
+HTU21DF Temp & Humidity sensor\
+LEDs\
 
