@@ -7,3 +7,46 @@ The goal for our project is to learn how to use beagle bone to interact with sen
 |Date| Progress|
 | ---------------- | --------------- |
 |10.31.2021|the general system outline and design is being worked out. Github repositories have been created and project wiki pages have been created.|
+
+### Target Build System
+We will be using Buildroot to deploy onto our BeagleBone Black Rev C development boards.  The specific version of Buildroot will be specified once development begins.
+
+### Hardware Platform
+Our project will utilize the BeagleBone Black Rev C with an onboard micro HDMI port, 512MB of DDR3L DRAM, 4GB onboard flash memory, and an AM3358 processor at 1GHz.  A custom Linux Buildroot image will be loaded onto a micro SD card based off of the Assignment 5 repository from the AESD course.
+
+### Open Source Projects Used
+We plan on using the BeagleBone Black device tree open source project (located at git://github.com/derekmolloy/boneDeviceTree.git) 
+While not an open source project, an I2C tutorial will be utilized as reference (located at https://www.teachmemicro.com/beaglebone-black-mpu6050-i2c-tutorial-part-2/)
+
+### Previously Discussed Content
+We are going to utilize the lecture material from the AESD course, specifically the content on configuring and deploying Buildroot systems. 
+
+### New Content
+
+### Shared Material
+N/A
+
+Source Code Organization
+The Buildroot repository will be located at: LINK HERE
+The application code will be located at: LINK HERE
+
+### Group Overview
+Team Project Members
+Chris Choi - co-leading firmware development, leading
+Dazong Chen - co-leading firmware development, leading
+
+### Schedule Page
+ADD SCHEDULE PAGE HERE
+
+### Student Demo Videos
+Will be added upon completion of the project.
+
+### Future Work
+To be determined....
+
+### Hardware
+2x Beaglebone Black
+SparkFun RGB and Gesture Sensor - APDS-9960
+HTU21DF Temp & Humidity sensor
+LEDs
+
