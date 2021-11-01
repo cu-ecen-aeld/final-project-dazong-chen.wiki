@@ -14,6 +14,12 @@ We will be using Buildroot to deploy onto our BeagleBone Black Rev C development
 ### Hardware Platform
 Our project will utilize the BeagleBone Black Rev C with an onboard micro HDMI port, 512MB of DDR3L DRAM, 4GB onboard flash memory, and an AM3358 processor at 1GHz.  A custom Linux Buildroot image will be loaded onto a micro SD card based off of the Assignment 5 repository from the AESD course.
 
+### Hardware
+2x Beaglebone Black\
+SparkFun RGB and Gesture Sensor - APDS-9960\
+HTU21DF Temp & Humidity sensor\
+LEDs
+
 ### Open Source Projects Used
 We plan on using the BeagleBone Black device tree open source project (located at git://github.com/derekmolloy/boneDeviceTree.git) 
 While not an open source project, an I2C tutorial will be utilized as reference (located at https://www.teachmemicro.com/beaglebone-black-mpu6050-i2c-tutorial-part-2/)
@@ -28,7 +34,7 @@ N/A
 
 ### Source Code Organization
 The Buildroot repository will be located at: [buildroot]()\
-The application code will be located at: [application]()\
+The application code will be located at: [application]()
 
 ### Group Overview
 Chris Choi - co-leading firmware development, leading\
@@ -43,9 +49,5 @@ Will be added upon completion of the project.
 ### Future Work
 To be determined....
 
-### Hardware
-2x Beaglebone Black\
-SparkFun RGB and Gesture Sensor - APDS-9960\
-HTU21DF Temp & Humidity sensor\
-LEDs\
+
 
