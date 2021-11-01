@@ -33,7 +33,7 @@ We are going to utilize the lecture material from the AESD course, specifically 
 N/A
 
 ### Source Code Organization
-The Buildroot repository will be located at: [buildroot]()\
+The Buildroot repository will be located at: [buildroot](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/main/final_buildroot)\
 The application code will be located at: [application]()
 
 ### Group Overview
