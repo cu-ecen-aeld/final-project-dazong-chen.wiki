@@ -32,7 +32,7 @@ The application code will be located at: LINK HERE
 
 ### Group Overview
 Team Project Members
-Chris Choi - co-leading firmware development, leading</br>
+Chris Choi - co-leading firmware development, leading\
 Dazong Chen - co-leading firmware development, leading
 
 ### Schedule Page
