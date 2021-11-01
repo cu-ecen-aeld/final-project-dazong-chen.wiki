@@ -12,4 +12,3 @@
 | Week 2 | :x: | Chris Choi | [I2C communication with gesture sensor] |
 | Week 3 | :x: | Dazong Chen | [Get socket server running] |
 | Week 3 | :x: | Chris Choi | [Get socket client running] |
-| Week 4 | :x: | Dazong Chen & Chris Choi | [Integration] |
