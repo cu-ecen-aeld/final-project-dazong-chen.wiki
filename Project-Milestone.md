@@ -6,8 +6,8 @@
 
 | Target Milestone | Status          | Owner            | Issue Link       |
 | ---------------- | --------------- | ---------------- | ---------------- |
-| Week 1 | :x: |Dazong Chen | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/1) |
-| Week 1 | :x: | Chris Choi | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/1) |
+| Week 1 | :heavy_plus_sign: |Dazong Chen | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/1) |
+| Week 1 | :heavy_plus_sign: | Chris Choi | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/1) |
 | Week 2 | :x: | Dazong Chen | [I2C communication sensors on Slave] |
 | Week 2 | :x: | Chris Choi | [PWM for LEDs on Master Device] |
 | Week 3 | :x: | Dazong Chen | [Get socket server running] |
