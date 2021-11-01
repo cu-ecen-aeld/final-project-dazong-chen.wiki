@@ -41,8 +41,8 @@ The Buildroot repository will be located at: [buildroot](https://github.com/cu-e
 The application code will be located at: [application](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/main/final_application)
 
 ### Group Overview
-Chris Choi - co-leading firmware development, leading\
-Dazong Chen - co-leading firmware development, leading
+Chris Choi - co-leading firmware development, leading master implementation
+Dazong Chen - co-leading firmware development, leading slave implementation
 
 ### Schedule Page
 [Milestone](https://github.com/cu-ecen-aeld/final-project-dazong-chen/wiki/Project-Milestone)
