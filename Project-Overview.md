@@ -4,5 +4,6 @@ The goal for our project is to learn how to use beagle bone to interact with sen
 ![Hardware Block Diagram](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/Hardware%20Block%20Diagram.jpg)
 
 ### Implementation Progress
-```
-```
+|Date| Progress|
+| ---------------- | --------------- |
+|10.31.2021|the general system outline and design is being worked out. Github repositories have been created and project wiki pages have been created.|
