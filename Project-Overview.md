@@ -35,7 +35,7 @@ Chris Choi - co-leading firmware development, leading\
 Dazong Chen - co-leading firmware development, leading
 
 ### Schedule Page
-ADD SCHEDULE PAGE HERE
+[Milestone](https://github.com/cu-ecen-aeld/final-project-dazong-chen/wiki/Project-Milestone)
 
 ### Student Demo Videos
 Will be added upon completion of the project.
