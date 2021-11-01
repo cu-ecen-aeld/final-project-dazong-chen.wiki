@@ -8,7 +8,8 @@
 | ---------------- | --------------- | ---------------- | ---------------- |
 | Week 1 | :x: |Dazong Chen | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/1) |
 | Week 1 | :x: | Chris Choi | [Buildroot Setup](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/1) |
-| Week 2 | :x: | Dazong Chen | [I2C communication with temperature sensor] |
-| Week 2 | :x: | Chris Choi | [I2C communication with gesture sensor] |
+| Week 2 | :x: | Dazong Chen | [I2C communication sensors on Slave] |
+| Week 2 | :x: | Chris Choi | [PWM for LEDs on Master Device] |
 | Week 3 | :x: | Dazong Chen | [Get socket server running] |
 | Week 3 | :x: | Chris Choi | [Get socket client running] |
+| Week 3 | :x: | Dazong Chen and Chris Choi | [System Integration (Master + Slave] |
