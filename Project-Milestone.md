@@ -1,0 +1,15 @@
+:heavy_check_mark: : **Completed**<br/>
+:heavy_plus_sign: : **Working On**<br/>
+:x: : **Not Started Yet**<br/>
+❓:  **Having Issue**<br/>
+
+
+| Target Milestone | Status          | Owner            | Issue Link       |
+| ---------------- | --------------- | ---------------- | ---------------- |
+| Week 1 | :x: |Dazong Chen | [Buildroot Setup] |
+| Week 1 | :x: | Chris Choi | [Buildroot Setup] |
+| Week 2 | :x: | Dazong Chen | [I2C communication with temperature sensor] |
+| Week 2 | :x: | Chris Choi | [I2C communication with gesture sensor] |
+| Week 3 | :x: | Dazong Chen | [Get socket server running] |
+| Week 3 | :x: | Chris Choi | [Get socket client running] |
+| Week 3 | :x: | Dazong Chen & Chris Choi | [Integration] |
