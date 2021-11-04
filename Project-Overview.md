@@ -16,7 +16,7 @@ Our project will utilize the BeagleBone Black Rev C with an onboard micro HDMI p
 
 #### Hardware Schematic
 ![BBB Master Hardware Schematic](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/BBB_Master_Schematic.png)
-![BBB Slave Hardware Schematic](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/BBB_Slave_Schematic.png)
+![BBB Slave Hardware Schematic](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/BBB_Slave_Schematic_V2.png)
 
 ### Hardware
 2x Beaglebone Black\
