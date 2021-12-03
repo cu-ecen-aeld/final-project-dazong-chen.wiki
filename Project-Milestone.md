@@ -13,3 +13,4 @@
 | Week 3 | :heavy_check_mark: | Dazong Chen | [I2C Patch](https://github.com/cu-ecen-aeld/final-project-dazong-chen/issues/4) |
 | Week 3 | :heavy_plus_sign: | Chris Choi | [GPIO working and working on PWM](https://github.com/cu-ecen-aeld/final-project-cchoi22915/issues/1) |
 | Week 4 | :heavy_check_mark: | Dazong Chen | [program for i2c sensor](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/master/final_application/i2c/main.c) |
+| Week 5 | :heavy_plus_sign: | Dazong Chen | [working on final integration]
