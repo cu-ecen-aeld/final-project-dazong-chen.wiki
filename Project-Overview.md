@@ -53,5 +53,6 @@ Will be added upon completion of the project.
 ### Future Work
 To be determined....
 
-
+### Scope change of the project
+Due the the gesture sensor was broken, we removed gesture sensor from our project
 
