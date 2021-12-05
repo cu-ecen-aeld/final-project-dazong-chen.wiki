@@ -1,7 +1,7 @@
 The goal for our project is to learn how to use beagle bone to interact with sensors and communications between two BeagleBone Black Rev C development boards. The project implements asynchronous interrupts between the sensors and the BeagleBones.  This will be generated from the sensors when new data is ready.  The slave BeagleBone will receive this interrupt, process the incoming data, and send the data to the master BeagleBone.  The master Beaglebone will then display the data to the user through LEDs.
 
 ### Block Diagram
-![Hardware Block Diagram](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/main/Images/Hardware%20Block%20Diagram.jpg)
+![Hardware Block Diagram](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/master/Images/Hardware%20Block%20Diagram.jpg)
 
 ### Implementation Progress
 |Date| Progress|
@@ -37,8 +37,8 @@ The project implements asynchronous interrupts between the sensors and the Beagl
 N/A
 
 ### Source Code Organization
-The Buildroot repository will be located at: [buildroot](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/main/final_buildroot)\
-The application code will be located at: [application](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/main/final_application)
+The Buildroot repository will be located at: [buildroot](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_buildroot)\
+The application code will be located at: [application](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_application)
 
 ### Group Overview
 Chris Choi - co-leading firmware development, leading master implementation\
