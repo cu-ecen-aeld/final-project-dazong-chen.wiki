@@ -8,6 +8,7 @@ The video demonstrates:
 - The overview of the server side
 - A demo run of the server implementation
 - Dazong's contribution to the project
+For the whole project demo please refer to Chris's video
 
 # Challenges
 - Get buildroot copied onto SD card, the version I used is 2021.08.1
