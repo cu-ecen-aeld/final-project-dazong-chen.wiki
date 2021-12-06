@@ -5,9 +5,8 @@ This page provides an overview of Dazong's contribution to the Room Temperature 
 See the video [here]()
 
 The video demonstrates:
-
-- The overview of the project
-- A demo run of the project
+- The overview of the server side
+- A demo run of the server implementation
 - Dazong's contribution to the project
 
 # Challenges
