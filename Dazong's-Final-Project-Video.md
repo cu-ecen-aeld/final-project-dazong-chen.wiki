@@ -6,9 +6,9 @@ See the video [here]()
 
 The video demonstrates:
 
--The overview of the project
--A demo run of the project
--Dazong's contribution to the project
+- The overview of the project
+- A demo run of the project
+- Dazong's contribution to the project
 
 # Challenges
 
