@@ -56,5 +56,5 @@ Will be added upon completion of the project.
 To be determined....
 
 ### Scope change of the project
-Originally on the server side we would like to gesture sensor too, which detects the swipe status and client side will blink a LED according to direction. Since the the gesture sensor was broken during trip, we removed gesture sensor from our project
+Originally on the server side we would like to gesture sensor too, which detects the swipe status and client side will blink a LED according to direction. Since the the gesture sensor was broken during trip, we removed it from our project
 
