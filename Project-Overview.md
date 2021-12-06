@@ -38,7 +38,8 @@ N/A
 
 ### Source Code Organization
 The Buildroot repository will be located at: [buildroot](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_buildroot)\
-The application code will be located at: [application](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_application)
+The application server code will be located at: [server](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_application)\
+The application client code will be located at: [client**ADD REPO LINK**]()
 
 ### Group Overview
 Chris Choi - co-leading firmware development, leading master implementation\
