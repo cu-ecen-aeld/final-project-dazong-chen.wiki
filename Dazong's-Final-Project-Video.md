@@ -16,3 +16,7 @@ For the whole project demo please refer to Chris's video
 - Understand built-in I2C command
 - Write a makefile
 # Lessons Learnt
+- how to implement buildroot image onto Beaglebone
+- how to make a patch file via github: [patch file implementation](https://github.com/cu-ecen-aeld/final-project-dazong-chen/blob/master/Wiki/how_to_make_patch.md)
+- how to enable ethernet option in buildroot
+- how to implement things step by step
