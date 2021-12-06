@@ -26,7 +26,8 @@ LEDs
 
 ### Open Source Projects Used
 We plan on using the [BeagleBone Black device tree open source project](https://github.com/derekmolloy/boneDeviceTree)\
-While not an open source project, an [I2C tutorial](https://www.teachmemicro.com/beaglebone-black-mpu6050-i2c-tutorial-part-2/) will be utilized as reference
+While not an open source project, an [I2C tutorial](https://www.teachmemicro.com/beaglebone-black-mpu6050-i2c-tutorial-part-2/) will be utilized as reference\
+For TCP/IP communication, we decide to use client and server source code from [Beej's Guide to Network Programming](https://beej.us/guide/bgnet/html/#socketman)
 
 ### Previously Discussed Content
 We are going to utilize the lecture material from the AESD course, specifically the content on configuring and deploying Buildroot systems. 
