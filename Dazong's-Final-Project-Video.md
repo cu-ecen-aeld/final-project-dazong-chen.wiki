@@ -1,4 +1,4 @@
-####Overview
+# Overview
 This page provides an overview of Aditya's contribution to the AESD Final Project - Room Temperature Indicator.
 
 Video Outline
