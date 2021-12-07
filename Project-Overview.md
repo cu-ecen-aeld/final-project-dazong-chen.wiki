@@ -7,7 +7,10 @@ The goal for our project is to learn how to use beagle bone to interact with sen
 |Date| Progress|
 | ---------------- | --------------- |
 |10.31.2021|the general system outline and design is being worked out. Github repositories have been created and project wiki pages have been created.|
-
+|11.09.2021|Beaglebone boots with buildroot successfully, buildroot ver 2021.08.1|
+|11.16.2021|Made I2C patch file for Beaglebone Device Tree, using git format-patch -1|
+|11.23.2021|server Beaglebone gets temperature data|
+|11.30.2021|server Beaglebone sends data to client beaglebone|
 ### Target Build System
 We will be using Buildroot to deploy onto our BeagleBone Black Rev C development boards.  The specific version of Buildroot will be specified once development begins.
 
@@ -20,9 +23,8 @@ Our project will utilize the BeagleBone Black Rev C with an onboard micro HDMI p
 
 ### Hardware
 2x Beaglebone Black\
-SparkFun RGB and Gesture Sensor - APDS-9960\
 HTU21DF Temp & Humidity sensor\
-LEDs
+RGB LEDs
 
 ### Open Source Projects Used
 We plan on using the [BeagleBone Black device tree open source project](https://github.com/derekmolloy/boneDeviceTree)\
