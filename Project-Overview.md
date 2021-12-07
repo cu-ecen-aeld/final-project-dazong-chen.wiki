@@ -9,7 +9,7 @@ The goal for our project is to learn how to use beagle bone to interact with sen
 |10.31.2021|the general system outline and design is being worked out. Github repositories have been created and project wiki pages have been created.|
 |11.09.2021|Beaglebone boots with buildroot successfully, buildroot ver 2021.08.1|
 |11.16.2021|Made I2C patch file for Beaglebone Device Tree, using git format-patch -1|
-|11.23.2021|server Beaglebone gets temperature data|
+|11.23.2021|server Beaglebone gets temperature data from temperature sensor through I2C bus|
 |11.30.2021|server Beaglebone sends data to client beaglebone|
 ### Target Build System
 We will be using Buildroot to deploy onto our BeagleBone Black Rev C development boards.  The specific version of Buildroot will be specified once development begins.
