@@ -2,7 +2,7 @@
 This page provides an overview of Dazong's contribution to the Room Temperature Indicator project
 
 # Video Outline
-See the video [here]()
+See the video [here](https://drive.google.com/file/d/1vXOp-VIVSvPztgHTVn_VoZqnPpKYi6tx/view?usp=sharing)
 
 The video demonstrates:
 - The overview of the server side
