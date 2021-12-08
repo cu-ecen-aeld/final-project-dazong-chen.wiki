@@ -45,8 +45,8 @@ The application server code will be located at: [server](https://github.com/cu-e
 The application client code will be located at: [client](https://github.com/cchoi22915/buildroot-aesd-application)
 
 ### Group Overview
-Chris Choi - co-leading firmware development, leading master implementation\
-Dazong Chen - co-leading firmware development, leading slave implementation
+Chris Choi - co-leading firmware development, leading server implementation\
+Dazong Chen - co-leading firmware development, leading client implementation
 
 ### Schedule Page
 [Milestone](https://github.com/cu-ecen-aeld/final-project-dazong-chen/wiki/Project-Milestone)
