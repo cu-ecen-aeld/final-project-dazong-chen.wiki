@@ -3,7 +3,7 @@ This page provides an overview of Chris's contribution to the Room Temperature I
 
 # Video Outline
 Link to the video:<br/>
-[Click Here YOUTUBE](https://www.youtube.com/watch?v=qj-fesSCyGI) HD and UHD version still processing\
+[Click Here YOUTUBE](https://youtu.be/NVe7vsv1Qtk) HD and UHD version still processing\
 [Click Here GOOGLE DRIVE](https://drive.google.com/file/d/1mabUOKBYxXOY8DrQS8A6WH_AJ94qB8IZ/view?usp=sharing)
 
 ## The video demonstrates:
