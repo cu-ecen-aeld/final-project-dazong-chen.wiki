@@ -17,5 +17,5 @@ For the whole project demo please refer to Chris's video
 - hardware delivery delayed
 # Lessons Learnt
 - how to implement buildroot image onto Beaglebone
-- how to make a patch file via github: [https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beaglebone-Black-I2C-patch)
+- how to make a patch file via github: [make patch file](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Beaglebone-Black-I2C-patch)
 - how to enable ethernet option in buildroot
