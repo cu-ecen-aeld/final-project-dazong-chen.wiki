@@ -3,8 +3,9 @@ This page provides an overview of Chris's contribution to the Room Temperature I
 
 # Video Outline
 Link to the video:<br/>
+[Click Here YOUTUBE](https://drive.google.com/file/d/1uKsOjtmue1THDuvb_2SL5XND3dJ3TZwX/view?usp=sharing)\
 [Click Here GOOGLE DRIVE](https://drive.google.com/file/d/1uKsOjtmue1THDuvb_2SL5XND3dJ3TZwX/view?usp=sharing)\
-[Click Here YOUTUBE](https://drive.google.com/file/d/1uKsOjtmue1THDuvb_2SL5XND3dJ3TZwX/view?usp=sharing)
+
 ## The video demonstrates:
 - A systematic overview of both the client and the server.
 - The video is in two parts
