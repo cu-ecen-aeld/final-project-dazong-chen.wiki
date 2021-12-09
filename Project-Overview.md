@@ -41,8 +41,7 @@ N/A
 
 ### Source Code Organization
 The Buildroot repository will be located at: [buildroot](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_buildroot)\
-The application server code will be located at: [server](https://github.com/cu-ecen-aeld/final-project-dazong-chen/tree/master/final_application)\
-The application client code will be located at: [client](https://github.com/cchoi22915/buildroot-aesd-application)
+The application server code will be located at: [Code](https://github.com/cu-ecen-aeld/final-project-dazong-chen)
 
 ### Group Overview
 Chris Choi - co-leading firmware development, leading server implementation\
